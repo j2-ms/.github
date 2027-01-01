@@ -12,7 +12,7 @@ At j2.ms, we build tools for the Linux box you leave on overnight.
 
 Sign back in to the same machine with the same account.
 
-- Run [`stacksmith setup`](https://github.com/j2-ms/stacksmith#already-running-containers) to find your saved settings.
+- Run [`stacksmith setup`](https://github.com/j2-ms/stacksmith#already-running-containers) to check for saved settings and unfinished work.
 - Run [`buzz-server`](https://github.com/j2-ms/buzz-server/blob/main/docs/setup.md#come-back-tomorrow) to see where you left off with your agent.
 
 </details>
